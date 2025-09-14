@@ -1,0 +1,7 @@
+{
+  "name": "AI Audio & Video Transcriber",
+  "description": "An application to transcribe audio and video files into text using advanced AI. It can even identify and label different speakers. Simply upload your file, or record audio directly, and get a text document of its content.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
